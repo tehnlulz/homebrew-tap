@@ -1,8 +1,8 @@
 cask "dipswitch" do
   arch arm: "aarch64"
 
-  version "0.9.13"
-  sha256 "119db4457df9372ddf74c00e6c61951ead5bde88c46374be32ff153e2f3675da"
+  version "0.9.14"
+  sha256 "b5a27514082414f3eeb5e74e9c8d54d0a7342c18378320227994059f4a9b0cec"
 
   url "https://dl.dipswitch.app/releases/#{version}/Dipswitch_#{version}_#{arch}.dmg",
       verified: "dl.dipswitch.app/releases/"
